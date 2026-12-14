@@ -1,0 +1,21 @@
+# Pyhton cache
+__pycache__/
+*.py[cod]
+
+# virtual environment
+.venv/
+venv/
+
+# Environment files
+.env
+*.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS code
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
