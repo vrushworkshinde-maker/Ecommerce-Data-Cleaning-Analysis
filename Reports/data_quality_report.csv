@@ -1,0 +1,26 @@
+,Missing_values,Missing_percentage,Data Type
+Customer_id,106,0.265,str
+Gender,115,0.2875,str
+Age,942,2.355,float64
+Totalhours_spendonApp,456,1.1400000000000001,str
+Numberof_ timesOrdered,391,0.9775,float64
+NumberofTimes_ordersAccepted,295,0.7374999999999999,float64
+Number_ofTimes_ordersDeclined,353,0.8825,float64
+Product_subCategory,101,0.2525,str
+Product_realprice,145,0.36250000000000004,str
+Product_marketingPrice,128,0.32,str
+Quantity,304,0.76,object
+Discount,109,0.2725,object
+CustomerFeedback,5230,13.075000000000001,str
+Order_date,476,1.1900000000000002,str
+ShippingDate,159,0.3975,str
+Delivered_date,91,0.2275,str
+DeliveryCharge,120,0.3,str
+DeliveryStatus,143,0.3575,str
+DeliveryRegion,44,0.11,str
+DeliveryState,44,0.11,str
+PaymentMode,796,1.9900000000000002,str
+Sales,122,0.305,str
+Cost,126,0.315,str
+Revenue,130,0.325,str
+Profit,22,0.055,float64

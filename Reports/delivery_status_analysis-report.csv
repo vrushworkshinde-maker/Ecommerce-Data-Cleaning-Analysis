@@ -1,0 +1,9 @@
+DeliveryStatus,Count,Percentege
+Delivered,13381,33.45
+Undelivered,13234,33.08
+Cancelled,2692,6.73
+Pending,2689,6.72
+Returned,2664,6.66
+Delayed,2604,6.51
+Intransit,2593,6.48
+Unknown,143,0.36

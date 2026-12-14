@@ -1,0 +1,6 @@
+Column,Lower_Limit,Upper_limit,Outlier_Count,Outlier_Percentage
+Age,-10.0,86.0,0,0.0
+Numberof_ timesOrdered,-20.5,63.5,0,0.0
+NumberofTimes_ordersAccepted,-18.0,38.0,142,0.36
+Number_ofTimes_ordersDeclined,-16.5,35.5,489,1.22
+Profit,-6372.228749999999,13465.94125,4379,10.95

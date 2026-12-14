@@ -1,0 +1,26 @@
+Column,Data_Type,Missing_Values,Missing_Percentage,Unique_Values
+Customer_id,str,106,0.26,38175
+Gender,str,117,0.29,2
+Age,float64,942,2.36,47
+Totalhours_spendonApp,float64,483,1.21,313
+Numberof_ timesOrdered,float64,391,0.98,42
+NumberofTimes_ordersAccepted,float64,295,0.74,42
+Number_ofTimes_ordersDeclined,float64,353,0.88,42
+Product_subCategory,str,103,0.26,45
+Product_realprice,float64,154,0.38,39321
+Product_marketingPrice,float64,138,0.34,39469
+Quantity,float64,305,0.76,8
+Discount,float64,118,0.3,2443
+CustomerFeedback,str,5230,13.08,57
+Order_date,str,476,1.19,2191
+ShippingDate,str,159,0.4,2206
+Delivered_date,str,91,0.23,2304
+DeliveryCharge,float64,153,0.38,3897
+DeliveryStatus,str,143,0.36,62
+DeliveryRegion,str,44,0.11,45
+DeliveryState,str,44,0.11,57
+PaymentMode,str,796,1.99,69
+Sales,float64,143,0.36,39500
+Cost,float64,136,0.34,39395
+Revenue,float64,139,0.35,39540
+Profit,float64,22,0.06,39149

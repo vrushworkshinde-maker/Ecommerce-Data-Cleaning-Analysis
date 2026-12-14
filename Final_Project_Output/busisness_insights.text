@@ -1,0 +1,70 @@
+ECOMMERCE BUSINESS INSIGHTS
+========================================
+Total Records:40000
+Total Columns:25
+Duplicate Record:0
+Total Missing Values:11081
+
+AgeAnalysis
+
+Totalhours_spendonAppAnalysis
+
+Numberof_ timesOrderedAnalysis
+
+NumberofTimes_ordersAcceptedAnalysis
+
+Number_ofTimes_ordersDeclinedAnalysis
+
+Product_realpriceAnalysis
+
+Product_marketingPriceAnalysis
+
+QuantityAnalysis
+
+DiscountAnalysis
+
+DeliveryChargeAnalysis
+
+SalesAnalysis
+
+CostAnalysis
+
+RevenueAnalysis
+
+ProfitAnalysis
+Average:5687.281493
+Minimum:-65571.52
+Maximum:291021.06
+
+Customer_idAnalysis
+Most Common:CID00010
+
+GenderAnalysis
+Most Common:Male
+
+Product_subCategoryAnalysis
+Most Common:Mobilephone
+
+CustomerFeedbackAnalysis
+Most Common:Very Good
+
+Order_dateAnalysis
+Most Common:3/25/2020
+
+ShippingDateAnalysis
+Most Common:1/25/2023
+
+Delivered_dateAnalysis
+Most Common:12/29/2024
+
+DeliveryStatusAnalysis
+Most Common:"Delivered"
+
+DeliveryRegionAnalysis
+Most Common:East
+
+DeliveryStateAnalysis
+Most Common:Bihar
+
+PaymentModeAnalysis
+Most Common:Wallet Payment

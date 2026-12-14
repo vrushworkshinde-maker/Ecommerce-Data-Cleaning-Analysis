@@ -1,0 +1,12 @@
+PaymentMode,Count,Percentage
+Cash On Delivery,6678,16.7
+Credit Card,6602,16.5
+Wallet,6029,15.07
+Debitcard,4367,10.92
+Netbanking,4349,10.87
+Phonepe,2277,5.69
+Upi,2260,5.65
+Paytm,2252,5.63
+Emi,2250,5.62
+Googlepay,2140,5.35
+Unknown,796,1.99
